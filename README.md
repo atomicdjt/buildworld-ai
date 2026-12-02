@@ -22,6 +22,10 @@
 
 BuildWorld AI is a browser-based systems simulation lab for designing, running, comparing, and reporting graph models of complex systems. Its core simulation and insight layer is deterministic: no paid AI API is required to run or explain a scenario.
 
+## Review a reproducible run
+
+Open the [live lab](https://buildworld-ai-v01-improvements.vercel.app/), pick a documented scenario, and rerun it with the recorded model version, seed, and inputs. The [methodology](METHODOLOGY.md) explains how to interpret outcomes, and the [testing notes](TESTING.md) describe verification coverage.
+
 ## Why it is interesting
 
 - **Reproducibility is explicit.** Reports record model version, seed, input fingerprint, and multi-seed ranges.
